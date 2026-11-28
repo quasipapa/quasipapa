@@ -26,7 +26,7 @@ Welches Instrument Agenten spielen können und wie die Partitur aussehen muss, d
 - **[corvia](https://github.com/corvia-lab/corvia)**, das volle Orchester: Business und IT teilen sich die Arbeit wie gewohnt, Agenten spielen als Teammitglieder mit. corvia sammelt, verknüpft und pflegt Metadaten und soll als Vorbild für größere Vorhaben dienen.
 - **[YouTube Playlist Player](https://github.com/quasipapa/youtube-player)**, die kleine Besetzung: Die inhaltliche Idee kommt von einem Menschen, Agenten machen daraus ein funktionsfähiges WordPress-Plugin, auch ohne tiefes IT-Wissen und ohne Spezialkenntnisse zu WordPress.
 
-Beide Projekte liefern echte Software, und bei beiden geht es zugleich um die Methode: Sie erproben bestimmte Vorgehensweisen und halten fest, was funktioniert, aber auch, was nicht funktioniert.
+Beide Projekte liefern echte Software, und bei beiden geht es zugleich um die Methode: Sie erproben bestimmte Vorgehensweisen und halten fest, was mit Agenten als Teammitglied funktioniert, aber auch, was nicht funktioniert.
 
 Ich bin überzeugt davon, dass sich die Zusammenarbeit zwischen Business und IT in naher Zukunft (eher Monate als Jahre) grundlegend ändern wird. Mit den Projekten hier will ich für mich und für andere Interessierte in einem geschützten Raum ausprobieren,
 
